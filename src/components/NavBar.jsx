@@ -9,7 +9,6 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 w-full z-50 border-b border-white/10 bg-zinc-950/80 backdrop-blur-md">
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         <a href="#Home" className="flex items-center gap-2 font-bold tracking-wider text-lg text-white group">
-          {/* <Code2 className="h-5 w-5 text-cyan-400 group-hover:rotate-12 transition-transform" /> */}
           <span>My Portfolio</span>
         </a>
 

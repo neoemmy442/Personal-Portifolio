@@ -14,7 +14,7 @@ export default function Hero() {
         <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
           Hi, I'm <br />
           <span className="bg-linear-to-r from-cyan-400 via-blue-400 to-blue-500 bg-clip-text text-transparent">
-            Okettayot Normanson
+            Okettayot Normanson Emmy
           </span>
         </h1>
         
