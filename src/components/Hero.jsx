@@ -47,7 +47,7 @@ export default function Hero() {
       <div className="flex justify-center lg:justify-end">
         <div className="relative group w-72 h-72 sm:w-85 sm:h-85 rounded-3xl border border-white/10 bg-white/5 backdrop-blur-md p-4 flex items-center justify-center shadow-2xl overflow-hidden">
           <div className="absolute inset-0 bg-linear-to-tr from-cyan-500/10 via-transparent to-blue-600/10 opacity-60 group-hover:opacity-100 transition-opacity duration-500" />
-          <img src="src/assets/profile.jpeg" alt="Profile Image" className="h-full w-full object-cover rounded-2xl" />
+          <img src="https://eommzheeunccsewvsjuk.supabase.co/storage/v1/object/public/PharmaCare/personal%20(1).jpeg" alt="Profile Image" className="h-full w-full object-cover rounded-2xl" />
         </div>
       </div>
     </section>
