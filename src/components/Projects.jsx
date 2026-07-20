@@ -24,7 +24,7 @@ export default function Projects() {
       tech: ["Typescript", "JavaScript", "TailwindCSS", "React", "Supabase"],
       github: "https://github.com/neoemmy442/",
       link: "",
-      image: ""
+      image: "src/assets/NamOutsourcing.png"
     }
   ];
 
