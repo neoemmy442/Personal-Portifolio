@@ -1,10 +1,7 @@
 import { Mail, Phone, MapPin, Github, Linkedin} from "lucide-react";
 
 export default function Contact() {
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    alert("Message routing form initialized successfully!");
-  };
+  const handleSubmit = () => {};
 
   return (
     <section id="Contact" className="py-20 max-w-7xl mx-auto px-6 space-y-12">

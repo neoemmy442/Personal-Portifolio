@@ -1,9 +1,7 @@
 import { Download, Mail } from "lucide-react";
 
 export default function Hero() {
-  const handleDownloadCV = () => {
-    window.open("/Okettayot_Normanson_CV.pdf", "_blank");
-  };
+  const handleDownloadCV = () => {};
 
   return (
     <section 

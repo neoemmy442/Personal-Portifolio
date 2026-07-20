@@ -3,7 +3,7 @@ import { Menu, X } from "lucide-react";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const navLinks = ["Home", "About", "Skills", "Projects", "Education", "Experience", "Contact"];
+  const navLinks = ["Home", "About", "Skills", "Projects", "Education", "Contact"];
 
   return (
     <nav className="fixed top-0 left-0 w-full z-50 border-b border-white/10 bg-zinc-950/80 backdrop-blur-md">
