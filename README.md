@@ -18,3 +18,30 @@ The goal of this project is to build an elegant, user-friendly, and fully respon
 - Styling: [Tailwind CSS](https://tailwindcss.com/)
 - Icons: [Lucide React](https://lucide.dev/)
 - Deployment Platform: [Vercel](https://vercel.com/)
+
+## Installation Instructions:
+
+# Download and install nvm:
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.6/install.sh | bash
+# in lieu of restarting the shell
+\. "$HOME/.nvm/nvm.sh"
+# Download and install Node.js:
+nvm install 26
+# Verify the Node.js version:
+node -v # Should print "v26.5.0".
+# Verify npm version:
+npm -v # Should print "11.17.0".
+
+# Install tailwindCSS
+npm install -D tailwindcss@3
+npx tailwindcss init
+
+Config TailwindCSS in vite.config.js
+Import TailwindCSS into the CSS file
+
+# Icons
+npm install react-icons
+npm install lucide-react
+
+## run, build and install commands
+npm install, npm run build && npm run dev
