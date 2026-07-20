@@ -1,8 +1,8 @@
 export default function Skills() {
   const categories = [
-    { title: "Languages", skills: ["Python", "JavaScript", "SQL", "Java"] },
+    { title: "Languages", skills: ["Python", "JavaScript", "SQL", "Java", "dart"] },
     { title: "Frontend Technologies", skills: ["React", "Tailwind CSS", "HTML", "CSS"] },
-    { title: "Backend Technologies", skills: ["Node.js", "Express", "RESTful APIs"] },
+    { title: "Backend Technologies", skills: ["Next.js"] },
     { title: "Tools & Platforms", skills: ["Git", "GitHub", "Vercel", "Vite"] },
   ];
 

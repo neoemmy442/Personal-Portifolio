@@ -17,20 +17,18 @@ export default function Navbar() {
             <a
               key={link}
               href={`#${link}`}
-              className="text-sm font-medium text-zinc-400 hover:text-white transition-colors"
+              className="text-sm font-medium text-zinc-400 hover:text-blue-500 transition-colors"
             >
               {link}
             </a>
           ))}
         </div>
 
-        {/* Mobile Menu Trigger */}
         <button onClick={() => setIsOpen(!isOpen)} className="md:hidden text-zinc-400 hover:text-white">
           {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
         </button>
       </div>
 
-      {/* Mobile Dropdown Panel */}
       {isOpen && (
         <div className="md:hidden border-b border-white/10 bg-zinc-950 px-6 py-4 space-y-3 flex flex-col">
           {navLinks.map((link) => (

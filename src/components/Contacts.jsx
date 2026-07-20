@@ -13,7 +13,7 @@ export default function Contact() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-5xl mx-auto items-start">
-{/* Contact Info Channels */}
+        
         <div className="space-y-6">
           <h4 className="text-xl font-semibold text-white">Contact Information</h4>
           <p className="text-sm text-zinc-400 leading-relaxed">
