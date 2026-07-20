@@ -38,7 +38,7 @@ export default function Projects() {
           </p>
         </div>
 
-        <div className="grid-cols-1 md:grid-cols-3 gap-12">
+        <div className="grid-cols-1 md:grid-cols-3 gap-12 space-y-4">
           {customProjects.map((proj, idx) => (
             <div key={idx} className="flex flex-col justify-between rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-md group hover:border-white/20 transition-all">
               <div className="space-y-4">

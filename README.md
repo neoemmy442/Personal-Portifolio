@@ -1,16 +1,20 @@
-# React + Vite
+## Overview
+The goal of this project is to build an elegant, user-friendly, and fully responsive personal portfolio website that highlights my journey, skills, and projects as a developer. Built with React and styled using TailwindCSS, it follows component-driven development, clean code practices, and smooth UI/UX design.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+## Features
+- Navigation Bar: Responsive menu with dynamic desktop links and a mobile-friendly mobile hamburger drawer.
+- Hero Section: Introduction section with CTA buttons ("Download CV" and "Contact Me").
+- About Me: Brief overview of personal background, interests, and career goals.
+- Skills Showcase: Categorized display of technical skills.
+- Projects Section: Showcase of key personal/academic projects featuring tech tags, descriptions, GitHub links, and live preview buttons.
+- Education: Clear timelines displaying educational background, achievements, and professional roles.
+- Contact Section & Footer
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Frontend Framework: [React](https://reactjs.org/)
+- Styling: [Tailwind CSS](https://tailwindcss.com/)
+- Icons: [Lucide React](https://lucide.dev/)
+- Deployment Platform: [Vercel](https://vercel.com/)
